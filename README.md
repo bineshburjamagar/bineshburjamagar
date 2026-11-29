@@ -13,7 +13,7 @@
 I'm a software engineer with 2+ years of experience building Flutter and Django REST applications, including an HRMS/payroll system used by 500+ people. I then completed an MSc in Data Science (Merit), and I'm now focused on Python, backend development and data analysis.
 
 - 🔭 Currently building: **.**
-- 🌱 Currently learning: **[e.g. Django, PostgreSQL, Docker, pytest]**
+- 🌱 Currently learning: **[Django, PostgreSQL, Docker, pytest]**
 - 💬 Ask me about: **Flutter, Python, data analysis**
 
 ---
